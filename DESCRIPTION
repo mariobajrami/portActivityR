@@ -1,0 +1,26 @@
+Package: portActivityR
+Type: Package
+Title: Reproducible Analysis of Daily Maritime Port Activity
+Version: 0.3.0
+Authors@R: person("Mario", "Bajrami", email = "mariobaj041@gmail.com",
+    role = c("aut", "cre"))
+Description: Imports and validates daily maritime activity data from local
+    comma-separated files or bounded user-initiated requests to public
+    PortWatch services. Provides date and identifier checks, coverage
+    diagnostics, indexed local queries, calendar-aware aggregation, weather
+    integration, trailing anomalies and an optional Parquet archive for
+    reproducible research. Missing observations remain distinct from reported
+    zeros. No third-party data are bundled and no bulk download
+    or background polling is performed. This is an independent package.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: jsonlite, utils, tools, stats
+Suggests: DBI, duckdb (>= 2.0.1)
+URL: https://github.com/mariobajrami/portActivityR,
+    https://portwatch.imf.org/
+BugReports: https://github.com/mariobajrami/portActivityR/issues
+NeedsCompilation: no
+Packaged: 2026-12-29 12:28:17 UTC; agent
+Author: Mario Bajrami [aut, cre]
+Maintainer: Mario Bajrami <mariobaj041@gmail.com>
